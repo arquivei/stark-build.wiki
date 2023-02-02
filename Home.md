@@ -4,6 +4,12 @@ This page contains information of impact on changes over every over versions
 of Stark Build that may need user repository adaptations or compatibility
 issues.
 
+## 0.1.1 -> 0.1.2
+
+This version is required if `go 1.20` is used. This version updates
+`golangci` to version `1.51.0`, which is compatible with `go 1.20`.
+
+
 ## 0.1.0 -> 0.1.1
 
 No local changes needed
